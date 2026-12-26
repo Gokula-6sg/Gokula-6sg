@@ -40,5 +40,5 @@
 
 <div align="center">
   :heart_eyes: Thanks for watching my profile! Have a nice day! :wink: <br/>
-  &copy; 2025 Gokulakrishnaa 
+  &copy; 2027 Gokulakrishnaa 
 </div>
